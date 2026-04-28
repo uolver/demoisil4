@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#padre{
+    width: 80%;
+    margin: auto;
+    background-color: aquamarine;
+    margin-top: 50px;
+}
+
+h1{
+    text-align: center;
+    background-color: bisque;
+}
+
+p{
+    text-align: center;
+    font-weight: bold;
+    background-color: aqua;
+    padding: 10px;
+}
+
+figure{
+    display: flex;
+}
+
+img{
+    width: 33.33%;
+}
